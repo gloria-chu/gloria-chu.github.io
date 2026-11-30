@@ -118,6 +118,9 @@ p { margin: 0; }
 .cv .grid { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 8px 16px; }
 .cv ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
 
+/* ---------- discourage saving images ---------- */
+img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+
 /* ---------- edit button (only when logged in) ---------- */
 .edit-btn {
   position: fixed; right: 16px; bottom: 16px; z-index: 40;

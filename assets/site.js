@@ -234,6 +234,11 @@
     document.body.appendChild(a);
   }
 
+  /* ---------- discourage saving images (right-click, drag, long-press) ---------- */
+  const isImg = (t) => t && (t.tagName === 'IMG' || (t.closest && t.closest('.bimg, .tile .ph, .lightbox figure')));
+  document.addEventListener('contextmenu', (e) => { if (isImg(e.target)) e.preventDefault(); });
+  document.addEventListener('dragstart', (e) => { if (isImg(e.target)) e.preventDefault(); });
+
   fetch('data/site.json?v=' + Date.now(), { cache: 'no-store' })
     .then((r) => r.json())
     .then((data) => {
