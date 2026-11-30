@@ -1,0 +1,164 @@
+{
+  "settings": {
+    "repo": "gloria-chu/gloria-chu.github.io",
+    "colors": {
+      "darkBg": "#1f3131",
+      "lightBg": "#efe3dc",
+      "text": "#b56947"
+    },
+    "defaultTheme": "dark",
+    "titleFont": "Antonio",
+    "bodyFont": "Helvetica",
+    "titleSize": {
+      "min": 50,
+      "vw": 7,
+      "max": 105
+    },
+    "bodySize": 16.5,
+    "lowercase": true
+  },
+  "home": {
+    "intro": "interior designer working across workplace, cultural and f&b spaces. [one-line intro — edit in the private editor]",
+    "selected": [
+      "project-01",
+      "project-02",
+      "project-03",
+      "project-04",
+      "project-05",
+      "project-06",
+      "project-07",
+      "project-08",
+      "project-09"
+    ]
+  },
+  "cv": {
+    "name": "Gloria Chu",
+    "intro": "[introduction: a few lines about you, your approach to design, and the kind of spaces you work on.]",
+    "links": [
+      {
+        "label": "[your email]",
+        "url": "mailto:hello@example.com"
+      },
+      {
+        "label": "linkedin",
+        "url": "https://www.linkedin.com"
+      },
+      {
+        "label": "instagram",
+        "url": "https://www.instagram.com"
+      }
+    ],
+    "experience": [
+      {
+        "years": "[2022 – present]",
+        "text": "[studio name] — workplace designer"
+      },
+      {
+        "years": "[2019 – 2022]",
+        "text": "[studio name] — [role]"
+      },
+      {
+        "years": "[2017 – 2019]",
+        "text": "[studio name] — [role]"
+      }
+    ],
+    "skills": [
+      "[skill, e.g. space planning]",
+      "[skill, e.g. FF&E specification]",
+      "[software, e.g. revit, sketchup, adobe suite]"
+    ],
+    "awards": [
+      {
+        "years": "[year]",
+        "text": "[award name — project]"
+      },
+      {
+        "years": "[year]",
+        "text": "[award name — project]"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "project-01",
+      "name": "project 01",
+      "category": "workplace",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "light",
+      "images": []
+    },
+    {
+      "slug": "project-02",
+      "name": "project 02",
+      "category": "workplace",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "light",
+      "images": []
+    },
+    {
+      "slug": "project-03",
+      "name": "project 03",
+      "category": "workplace",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "light",
+      "images": []
+    },
+    {
+      "slug": "project-04",
+      "name": "project 04",
+      "category": "workplace",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "light",
+      "images": []
+    },
+    {
+      "slug": "project-05",
+      "name": "project 05",
+      "category": "cultural",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "dark",
+      "images": []
+    },
+    {
+      "slug": "project-06",
+      "name": "project 06",
+      "category": "cultural",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "dark",
+      "images": []
+    },
+    {
+      "slug": "project-07",
+      "name": "project 07",
+      "category": "fnb",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "dark",
+      "images": []
+    },
+    {
+      "slug": "project-08",
+      "name": "project 08",
+      "category": "fnb",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "dark",
+      "images": []
+    },
+    {
+      "slug": "project-09",
+      "name": "project 09",
+      "category": "fnb",
+      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
+      "year": "[year]",
+      "theme": "dark",
+      "images": []
+    }
+  ]
+}
