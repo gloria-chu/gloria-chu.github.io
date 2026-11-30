@@ -28,7 +28,8 @@
       "project-06",
       "project-07",
       "project-08",
-      "project-09"
+      "project-09",
+      "m"
     ]
   },
   "cv": {
@@ -114,6 +115,104 @@
       "year": "[year]",
       "theme": "light",
       "images": []
+    },
+    {
+      "slug": "m",
+      "name": "M+",
+      "category": "cultural",
+      "description": "",
+      "year": "2021",
+      "theme": "light",
+      "images": [
+        {
+          "src": "images/m/mx3kkxgmv0ys.jpg",
+          "thumb": "images/m/mx3kkxgmv0ys-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keq2uzpjn.jpg",
+          "thumb": "images/m/mx3keq2uzpjn-thumb.jpg",
+          "w": 1501,
+          "h": 1000,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqbgcfqk.jpg",
+          "thumb": "images/m/mx3keqbgcfqk-thumb.jpg",
+          "w": 2400,
+          "h": 1192,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqrompw2.jpg",
+          "thumb": "images/m/mx3keqrompw2-thumb.jpg",
+          "w": 2400,
+          "h": 982,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3klmmv8uft.jpg",
+          "thumb": "images/m/mx3klmmv8uft-thumb.jpg",
+          "w": 1535,
+          "h": 2048,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3km9qhejk8.jpg",
+          "thumb": "images/m/mx3km9qhejk8-thumb.jpg",
+          "w": 736,
+          "h": 1103,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqogxoqo.jpg",
+          "thumb": "images/m/mx3keqogxoqo-thumb.jpg",
+          "w": 2400,
+          "h": 1798,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3kequhwwmz.jpg",
+          "thumb": "images/m/mx3kequhwwmz-thumb.jpg",
+          "w": 2400,
+          "h": 982,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3ko73ubf5h.jpg",
+          "thumb": "images/m/mx3ko73ubf5h-thumb.jpg",
+          "w": 1600,
+          "h": 1102,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keq0dllsv.jpg",
+          "thumb": "images/m/mx3keq0dllsv-thumb.jpg",
+          "w": 1920,
+          "h": 1166,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3kmy77aasx.jpg",
+          "thumb": "images/m/mx3kmy77aasx-thumb.jpg",
+          "w": 2400,
+          "h": 1697,
+          "caption": "",
+          "full": false
+        }
+      ]
     },
     {
       "slug": "project-05",
