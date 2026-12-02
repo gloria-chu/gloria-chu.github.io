@@ -21,16 +21,8 @@
   "home": {
     "intro": "interior designer working across workplace, cultural and f&b spaces. [one-line intro — edit in the private editor]",
     "selected": [
-      "project-01",
-      "project-02",
-      "project-03",
-      "project-04",
-      "project-05",
-      "project-06",
-      "project-07",
-      "project-08",
-      "project-09",
-      "m"
+      "m",
+      "mr-mrs-fox"
     ]
   },
   "cv": {
@@ -86,7 +78,7 @@
       "name": "M+",
       "category": "cultural",
       "description": "M+ Museum stands as a landmark of contemporary visual culture, designed by Herzog & de Meuron. With its striking architectural presence and mission to inspire creativity, M+ demands equally thoughtful and immersive interior spaces.\n\nAs a Hong Kong native, working on this project from London is especially meaningful, allowing me to contribute, celebrate and take pride in the rich cultural heritage of my hometown.\n\nAs part of the appointed interior team, we help shape this iconic project through the design of its two museum shops - crafting retail environments that echo the museum’s bold identity while offering visitors a seamless and inspiring extension of their cultural experience.",
-      "year": "",
+      "year": "2021",
       "theme": "light",
       "images": [
         {
@@ -196,85 +188,118 @@
       ]
     },
     {
-      "slug": "project-01",
-      "name": "project 01",
-      "category": "workplace",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "light",
-      "images": []
-    },
-    {
-      "slug": "project-02",
-      "name": "project 02",
-      "category": "workplace",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "light",
-      "images": []
-    },
-    {
-      "slug": "project-03",
-      "name": "project 03",
-      "category": "workplace",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "light",
-      "images": []
-    },
-    {
-      "slug": "project-04",
-      "name": "project 04",
-      "category": "workplace",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "light",
-      "images": []
-    },
-    {
-      "slug": "project-05",
-      "name": "project 05",
-      "category": "cultural",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "dark",
-      "images": []
-    },
-    {
-      "slug": "project-06",
-      "name": "project 06",
-      "category": "cultural",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "dark",
-      "images": []
-    },
-    {
-      "slug": "project-07",
-      "name": "project 07",
+      "slug": "mr-mrs-fox",
+      "name": "Mr & Mrs Fox",
       "category": "fnb",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
+      "description": "Mr & Mrs Fox is a 3-storeys bar & restaurant covering in total 10,000sf; catering over 230 seats indoor and outdoor.\n\nConcept inspired by the popular children’s novel, Fantastic Mr Fox. Eccentric details, vintage furniture & decor, gives the space a whimsical ambiance, creates the experience of entering a storybook.",
+      "year": "",
       "theme": "dark",
-      "images": []
-    },
-    {
-      "slug": "project-08",
-      "name": "project 08",
-      "category": "fnb",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "dark",
-      "images": []
-    },
-    {
-      "slug": "project-09",
-      "name": "project 09",
-      "category": "fnb",
-      "description": "[project description, typed in the private editor: client, location, size, year, and a few lines on the design idea.]",
-      "year": "[year]",
-      "theme": "dark",
-      "images": []
+      "images": [
+        {
+          "src": "images/mr-mrs-fox/mx62jazfrpn1.jpg",
+          "thumb": "images/mr-mrs-fox/mx62jazfrpn1-thumb.jpg",
+          "w": 2400,
+          "h": 1557,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62jbgr3doj.jpg",
+          "thumb": "images/mr-mrs-fox/mx62jbgr3doj-thumb.jpg",
+          "w": 1200,
+          "h": 674,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62jbbecqeq.jpg",
+          "thumb": "images/mr-mrs-fox/mx62jbbecqeq-thumb.jpg",
+          "w": 2400,
+          "h": 1846,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62japlawlk.jpg",
+          "thumb": "images/mr-mrs-fox/mx62japlawlk-thumb.jpg",
+          "w": 1800,
+          "h": 2400,
+          "caption": "a playful detail woven into the staircase, balusters carved into fox sculptures commissioned to local artists.",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62jb3wl7o3.jpg",
+          "thumb": "images/mr-mrs-fox/mx62jb3wl7o3-thumb.jpg",
+          "w": 1800,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx63nf5vxgmr.jpg",
+          "thumb": "images/mr-mrs-fox/mx63nf5vxgmr-thumb.jpg",
+          "w": 2152,
+          "h": 2152,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62jagnznoh.jpg",
+          "thumb": "images/mr-mrs-fox/mx62jagnznoh-thumb.jpg",
+          "w": 1600,
+          "h": 2400,
+          "caption": "bespoke butchery pulley light",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62jb7ftgto.jpg",
+          "thumb": "images/mr-mrs-fox/mx62jb7ftgto-thumb.jpg",
+          "w": 2400,
+          "h": 1683,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62x3vmbdqr.jpg",
+          "thumb": "images/mr-mrs-fox/mx62x3vmbdqr-thumb.jpg",
+          "w": 2400,
+          "h": 1350,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx63074u4vgc.jpg",
+          "thumb": "images/mr-mrs-fox/mx63074u4vgc-thumb.jpg",
+          "w": 1558,
+          "h": 1113,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62jbffgjqz.jpg",
+          "thumb": "images/mr-mrs-fox/mx62jbffgjqz-thumb.jpg",
+          "w": 2400,
+          "h": 1573,
+          "caption": "On the top floor is an exclusive private dining room. The foyer is meticulously designed as a chaotic office, loaded with genuine antiques and old books.",
+          "full": true
+        },
+        {
+          "src": "images/mr-mrs-fox/mx634hl5yzcz.jpg",
+          "thumb": "images/mr-mrs-fox/mx634hl5yzcz-thumb.jpg",
+          "w": 514,
+          "h": 718,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/mr-mrs-fox/mx62x43gc6ch.jpg",
+          "thumb": "images/mr-mrs-fox/mx62x43gc6ch-thumb.jpg",
+          "w": 2400,
+          "h": 1920,
+          "caption": "",
+          "full": false
+        }
+      ]
     }
   ]
 }
