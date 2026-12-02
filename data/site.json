@@ -19,14 +19,15 @@
     "lowercase": true
   },
   "home": {
-    "intro": "interior designer working across workplace, cultural and f&b spaces. [one-line intro — edit in the private editor]",
+    "intro": "space planning, concept, development, ff&e, site tracking, client facing, consultant & contractor coordination - interior design ",
     "selected": [
       "m",
       "mr-mrs-fox",
       "issaya",
       "va-dundee",
       "one-crest",
-      "springer-nature"
+      "springer-nature",
+      "little-creatures"
     ]
   },
   "cv": {
@@ -77,120 +78,6 @@
     ]
   },
   "projects": [
-    {
-      "slug": "m",
-      "name": "M+",
-      "category": "cultural",
-      "description": "M+ Museum stands as a landmark of contemporary visual culture, designed by Herzog & de Meuron. With its striking architectural presence and mission to inspire creativity, M+ demands equally thoughtful and immersive interior spaces.\n\nAs a Hong Kong native, working on this project from London is especially meaningful, allowing me to contribute, celebrate and take pride in the rich cultural heritage of my hometown.\n\nAs part of the appointed interior team, we help shape this iconic project through the design of its two museum shops - crafting retail environments that echo the museum’s bold identity while offering visitors a seamless and inspiring extension of their cultural experience.",
-      "year": "2021",
-      "theme": "light",
-      "images": [
-        {
-          "src": "images/m/mx3kkxgmv0ys.jpg",
-          "thumb": "images/m/mx3kkxgmv0ys-thumb.jpg",
-          "w": 2400,
-          "h": 1800,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keq2uzpjn.jpg",
-          "thumb": "images/m/mx3keq2uzpjn-thumb.jpg",
-          "w": 1501,
-          "h": 1000,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keqrompw2.jpg",
-          "thumb": "images/m/mx3keqrompw2-thumb.jpg",
-          "w": 2400,
-          "h": 982,
-          "caption": "pavilions are created as anchor points to break up the vast shop space. Identifying zones and focuses for more effective circulation and product arrangement.",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keqbgcfqk.jpg",
-          "thumb": "images/m/mx3keqbgcfqk-thumb.jpg",
-          "w": 2400,
-          "h": 1192,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3kequhwwmz.jpg",
-          "thumb": "images/m/mx3kequhwwmz-thumb.jpg",
-          "w": 2400,
-          "h": 982,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3klmmv8uft.jpg",
-          "thumb": "images/m/mx3klmmv8uft-thumb.jpg",
-          "w": 1535,
-          "h": 2048,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3km9qhejk8.jpg",
-          "thumb": "images/m/mx3km9qhejk8-thumb.jpg",
-          "w": 736,
-          "h": 1103,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keqogxoqo.jpg",
-          "thumb": "images/m/mx3keqogxoqo-thumb.jpg",
-          "w": 2400,
-          "h": 1798,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3ko73ubf5h.jpg",
-          "thumb": "images/m/mx3ko73ubf5h-thumb.jpg",
-          "w": 1600,
-          "h": 1102,
-          "caption": "M+ is a museum that focuses on local and Asian culture, it is important that our design is also rooted in and inspired by the local life and elements.",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keq0dllsv.jpg",
-          "thumb": "images/m/mx3keq0dllsv-thumb.jpg",
-          "w": 1920,
-          "h": 1166,
-          "caption": "Pai Dong - 排檔 is a type of traditional street stall in Hong Kong, always painted in a specific shade of green. They can be folded up into a box that occupies a tiny footprint, yet when unfolded, it expands into an array of functional shop space. We have taken inspiration from its adaptability, given it a twist and developed a series of versatile retail / VM space.",
-          "full": false
-        },
-        {
-          "src": "images/m/mx61tpb5xmii.jpg",
-          "thumb": "images/m/mx61tpb5xmii-thumb.jpg",
-          "w": 1418,
-          "h": 1418,
-          "caption": "",
-          "full": true
-        },
-        {
-          "src": "images/m/mx61xio6ppck.jpg",
-          "thumb": "images/m/mx61xio6ppck-thumb.jpg",
-          "w": 2400,
-          "h": 1601,
-          "caption": "features a long-stretching wall bay that spans across the North Wall. Inspired by Bai Zi Gui - 百子櫃, the traditional hundred-drawer apothecary cabinet.",
-          "full": false
-        },
-        {
-          "src": "images/m/mx61xp8wuip0.jpg",
-          "thumb": "images/m/mx61xp8wuip0-thumb.jpg",
-          "w": 736,
-          "h": 1111,
-          "caption": "",
-          "full": false
-        }
-      ]
-    },
     {
       "slug": "mr-mrs-fox",
       "name": "Mr & Mrs Fox",
@@ -396,6 +283,104 @@
       ]
     },
     {
+      "slug": "little-creatures",
+      "name": "Little Creatures",
+      "category": "fnb",
+      "description": "transforming a run-down site into a popular Tap Room & Kitchen for the young and energetic brewery, Little Creatures\nfrom Australia, as they expand their business worldwide.",
+      "year": "",
+      "theme": "light",
+      "images": [
+        {
+          "src": "images/little-creatures/mx6dutoj3ug6.jpg",
+          "thumb": "images/little-creatures/mx6dutoj3ug6-thumb.jpg",
+          "w": 2000,
+          "h": 1164,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/little-creatures/mx6dutls4lxs.jpg",
+          "thumb": "images/little-creatures/mx6dutls4lxs-thumb.jpg",
+          "w": 2000,
+          "h": 1216,
+          "caption": "Set in an older neighbourhood undergoing revitalisation, the design intentionally retains a rough edge, which fits within the context while taking off to a new era.",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6dxase4quu.jpg",
+          "thumb": "images/little-creatures/mx6dxase4quu-thumb.jpg",
+          "w": 1434,
+          "h": 1024,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6dutitilih.jpg",
+          "thumb": "images/little-creatures/mx6dutitilih-thumb.jpg",
+          "w": 2000,
+          "h": 1407,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6dutam4obx.jpg",
+          "thumb": "images/little-creatures/mx6dutam4obx-thumb.jpg",
+          "w": 1844,
+          "h": 644,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6duu6eykh0.jpg",
+          "thumb": "images/little-creatures/mx6duu6eykh0-thumb.jpg",
+          "w": 2300,
+          "h": 1024,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6dutc1g3vt.jpg",
+          "thumb": "images/little-creatures/mx6dutc1g3vt-thumb.jpg",
+          "w": 800,
+          "h": 867,
+          "caption": "bespoke wall light - caged fluorescent tube",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6dutfntu4e.jpg",
+          "thumb": "images/little-creatures/mx6dutfntu4e-thumb.jpg",
+          "w": 2000,
+          "h": 1521,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6dutrkjodh.jpg",
+          "thumb": "images/little-creatures/mx6dutrkjodh-thumb.jpg",
+          "w": 1393,
+          "h": 1846,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/little-creatures/mx6duu4aav12.jpg",
+          "thumb": "images/little-creatures/mx6duu4aav12-thumb.jpg",
+          "w": 2400,
+          "h": 911,
+          "caption": "A key design move involved opening up the front and rear walls, allowing natural light to flood what was once a long, dark, and damp interior.",
+          "full": false
+        },
+        {
+          "src": "images/little-creatures/mx6dut988m8p.jpg",
+          "thumb": "images/little-creatures/mx6dut988m8p-thumb.jpg",
+          "w": 1878,
+          "h": 1056,
+          "caption": "",
+          "full": false
+        }
+      ]
+    },
+    {
       "slug": "va-dundee",
       "name": "V&A Dundee",
       "category": "cultural",
@@ -510,66 +495,114 @@
       ]
     },
     {
-      "slug": "one-crest",
-      "name": "One Crest",
-      "category": "workplace",
-      "description": "a CAT A building reception space designed for financial elites and beyond conventional luxury The design draws inspiration from fiction and character persona — the Cool Villain — where success, confidence and authority define the experience. \n\nIt embraces a reduced palette with high contrast, using repetition and indirect lighting to create a sense of drama, shaping an atmosphere that is both alluring and refined. A powerful, composed environment that reflects individuals that are accustomed to exclusivity, commanding presence and influence.",
-      "year": "",
-      "theme": "dark",
+      "slug": "m",
+      "name": "M+",
+      "category": "cultural",
+      "description": "M+ Museum stands as a landmark of contemporary visual culture, designed by Herzog & de Meuron. With its striking architectural presence and mission to inspire creativity, M+ demands equally thoughtful and immersive interior spaces.\n\nAs a Hong Kong native, working on this project from London is especially meaningful, allowing me to contribute, celebrate and take pride in the rich cultural heritage of my hometown.\n\nAs part of the appointed interior team, we help shape this iconic project through the design of its two museum shops - crafting retail environments that echo the museum’s bold identity while offering visitors a seamless and inspiring extension of their cultural experience.",
+      "year": "2021",
+      "theme": "light",
       "images": [
         {
-          "src": "images/one-crest/mx6blc5fp4fp.jpg",
-          "thumb": "images/one-crest/mx6blc5fp4fp-thumb.jpg",
+          "src": "images/m/mx3kkxgmv0ys.jpg",
+          "thumb": "images/m/mx3kkxgmv0ys-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keq2uzpjn.jpg",
+          "thumb": "images/m/mx3keq2uzpjn-thumb.jpg",
+          "w": 1501,
+          "h": 1000,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqrompw2.jpg",
+          "thumb": "images/m/mx3keqrompw2-thumb.jpg",
+          "w": 2400,
+          "h": 982,
+          "caption": "pavilions are created as anchor points to break up the vast shop space. Identifying zones and focuses for more effective circulation and product arrangement.",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqbgcfqk.jpg",
+          "thumb": "images/m/mx3keqbgcfqk-thumb.jpg",
+          "w": 2400,
+          "h": 1192,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3kequhwwmz.jpg",
+          "thumb": "images/m/mx3kequhwwmz-thumb.jpg",
+          "w": 2400,
+          "h": 982,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3klmmv8uft.jpg",
+          "thumb": "images/m/mx3klmmv8uft-thumb.jpg",
+          "w": 1535,
+          "h": 2048,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3km9qhejk8.jpg",
+          "thumb": "images/m/mx3km9qhejk8-thumb.jpg",
+          "w": 736,
+          "h": 1103,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqogxoqo.jpg",
+          "thumb": "images/m/mx3keqogxoqo-thumb.jpg",
+          "w": 2400,
+          "h": 1798,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3ko73ubf5h.jpg",
+          "thumb": "images/m/mx3ko73ubf5h-thumb.jpg",
+          "w": 1600,
+          "h": 1102,
+          "caption": "M+ is a museum that focuses on local and Asian culture, it is important that our design is also rooted in and inspired by the local life and elements.",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keq0dllsv.jpg",
+          "thumb": "images/m/mx3keq0dllsv-thumb.jpg",
           "w": 1920,
-          "h": 1080,
+          "h": 1166,
+          "caption": "Pai Dong - 排檔 is a type of traditional street stall in Hong Kong, always painted in a specific shade of green. They can be folded up into a box that occupies a tiny footprint, yet when unfolded, it expands into an array of functional shop space. We have taken inspiration from its adaptability, given it a twist and developed a series of versatile retail / VM space.",
+          "full": false
+        },
+        {
+          "src": "images/m/mx61tpb5xmii.jpg",
+          "thumb": "images/m/mx61tpb5xmii-thumb.jpg",
+          "w": 1418,
+          "h": 1418,
           "caption": "",
           "full": true
         },
         {
-          "src": "images/one-crest/mx6blblub3dp.jpg",
-          "thumb": "images/one-crest/mx6blblub3dp-thumb.jpg",
-          "w": 1920,
-          "h": 1080,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blbuicrst.jpg",
-          "thumb": "images/one-crest/mx6blbuicrst-thumb.jpg",
-          "w": 1920,
-          "h": 1080,
-          "caption": "The transition from the high-ceilinged space into the more intimate lift lobby is articulated through a portal of staggered, receding arches, guiding the shift in scale while creating a sense of enclosure.",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blc1c8w0p.jpg",
-          "thumb": "images/one-crest/mx6blc1c8w0p-thumb.jpg",
+          "src": "images/m/mx61xio6ppck.jpg",
+          "thumb": "images/m/mx61xio6ppck-thumb.jpg",
           "w": 2400,
-          "h": 1698,
-          "caption": "",
+          "h": 1601,
+          "caption": "features a long-stretching wall bay that spans across the North Wall. Inspired by Bai Zi Gui - 百子櫃, the traditional hundred-drawer apothecary cabinet.",
           "full": false
         },
         {
-          "src": "images/one-crest/mx6blbqlxy7s.jpg",
-          "thumb": "images/one-crest/mx6blbqlxy7s-thumb.jpg",
-          "w": 2400,
-          "h": 1350,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blc39cnlc.jpg",
-          "thumb": "images/one-crest/mx6blc39cnlc-thumb.jpg",
-          "w": 1920,
-          "h": 1080,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blbs5x8sr.jpg",
-          "thumb": "images/one-crest/mx6blbs5x8sr-thumb.jpg",
-          "w": 720,
-          "h": 1008,
+          "src": "images/m/mx61xp8wuip0.jpg",
+          "thumb": "images/m/mx61xp8wuip0-thumb.jpg",
+          "w": 736,
+          "h": 1111,
           "caption": "",
           "full": false
         }
@@ -684,6 +717,72 @@
           "thumb": "images/springer-nature/mx6ceqif77ns-thumb.jpg",
           "w": 2400,
           "h": 1800,
+          "caption": "",
+          "full": false
+        }
+      ]
+    },
+    {
+      "slug": "one-crest",
+      "name": "One Crest",
+      "category": "workplace",
+      "description": "a CAT A building reception space designed for financial elites and beyond conventional luxury The design draws inspiration from fiction and character persona — the Cool Villain — where success, confidence and authority define the experience. \n\nIt embraces a reduced palette with high contrast, using repetition and indirect lighting to create a sense of drama, shaping an atmosphere that is both alluring and refined. A powerful, composed environment that reflects individuals that are accustomed to exclusivity, commanding presence and influence.",
+      "year": "",
+      "theme": "dark",
+      "images": [
+        {
+          "src": "images/one-crest/mx6blc5fp4fp.jpg",
+          "thumb": "images/one-crest/mx6blc5fp4fp-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/one-crest/mx6blblub3dp.jpg",
+          "thumb": "images/one-crest/mx6blblub3dp-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blbuicrst.jpg",
+          "thumb": "images/one-crest/mx6blbuicrst-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "The transition from the high-ceilinged space into the more intimate lift lobby is articulated through a portal of staggered, receding arches, guiding the shift in scale while creating a sense of enclosure.",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blc1c8w0p.jpg",
+          "thumb": "images/one-crest/mx6blc1c8w0p-thumb.jpg",
+          "w": 2400,
+          "h": 1698,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blbqlxy7s.jpg",
+          "thumb": "images/one-crest/mx6blbqlxy7s-thumb.jpg",
+          "w": 2400,
+          "h": 1350,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blc39cnlc.jpg",
+          "thumb": "images/one-crest/mx6blc39cnlc-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blbs5x8sr.jpg",
+          "thumb": "images/one-crest/mx6blbs5x8sr-thumb.jpg",
+          "w": 720,
+          "h": 1008,
           "caption": "",
           "full": false
         }
