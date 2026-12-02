@@ -22,7 +22,8 @@
     "intro": "interior designer working across workplace, cultural and f&b spaces. [one-line intro — edit in the private editor]",
     "selected": [
       "m",
-      "mr-mrs-fox"
+      "mr-mrs-fox",
+      "issaya"
     ]
   },
   "cv": {
@@ -300,6 +301,15 @@
           "full": false
         }
       ]
+    },
+    {
+      "slug": "issaya",
+      "name": "Issaya",
+      "category": "fnb",
+      "description": "Issaya Siamese Club, a renowned high-end Thai restaurant originating from Bangkok, has chosen Hong Kong as the destination for its first overseas location. Designed as an extension of its flagship, the new space embodies the brand’s signature vibrancy.\n\nSet against the backdrop of a city built from glass and concrete, the interior offers a striking contrast - lush, plant-filled, crafted with a palette of rustic materials. A deliberate interplay of urban context and tropical retreat.",
+      "year": "",
+      "theme": "dark",
+      "images": []
     }
   ]
 }
