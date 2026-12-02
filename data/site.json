@@ -28,11 +28,11 @@
   },
   "cv": {
     "name": "Gloria Chu",
-    "intro": "[introduction: a few lines about you, your approach to design, and the kind of spaces you work on.]",
+    "intro": "I have a strong passion for creating thoughtful and inspiring spaces, \nI drive projects from concept to completion.\n\nWith 15 years of international experience in interior design, I have developed a well-rounded skill set, navigating both the creative and technical dimensions of a project. I strive to deliver design excellence while facilitating a seamless project journey through effective communication and coordination with clients, consultants and contractors.\n\nHaving worked across a diverse range of sectors, including workplace, hospitality, museums and healthcare, I bring a breadth of experience and an adaptable approach to every project. I see constraints as opportunities for thoughtful innovation, developing designs that are responsive to each project's unique needs and identity. Balancing concepts with practical, strategic solutions, ensuring that creative vision is always grounded in purpose and possibility.",
     "links": [
       {
-        "label": "[your email]",
-        "url": "mailto:hello@example.com"
+        "label": "email",
+        "url": "gloriachuckle@gmail.com"
       },
       {
         "label": "linkedin",
@@ -46,7 +46,7 @@
     "experience": [
       {
         "years": "[2022 – present]",
-        "text": "[studio name] — workplace designer"
+        "text": "[studio name] — [role]"
       },
       {
         "years": "[2019 – 2022]",
