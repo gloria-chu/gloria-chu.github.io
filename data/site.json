@@ -23,7 +23,8 @@
     "selected": [
       "m",
       "mr-mrs-fox",
-      "issaya"
+      "issaya",
+      "va-dundee"
     ]
   },
   "cv": {
@@ -183,6 +184,120 @@
           "thumb": "images/m/mx61xp8wuip0-thumb.jpg",
           "w": 736,
           "h": 1111,
+          "caption": "",
+          "full": false
+        }
+      ]
+    },
+    {
+      "slug": "va-dundee",
+      "name": "V&A Dundee",
+      "category": "cultural",
+      "description": "Set within a landmark creation by Japanese architect Kengo Kuma, our interior team has undertaken the design of its Cafe, Retail and Restaurant space.\n\nInspired by the architecture itself and Dundee’s rich shipbuilding history, design details throughout the space resonate with both the past and future.",
+      "year": "2018",
+      "theme": "light",
+      "images": [
+        {
+          "src": "images/va-dundee/mx6a5olzdvx9.jpg",
+          "thumb": "images/va-dundee/mx6a5olzdvx9-thumb.jpg",
+          "w": 2400,
+          "h": 1600,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/va-dundee/mx6a5oyddm3l.jpg",
+          "thumb": "images/va-dundee/mx6a5oyddm3l-thumb.jpg",
+          "w": 1500,
+          "h": 1327,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5o9e0msl.jpg",
+          "thumb": "images/va-dundee/mx6a5o9e0msl-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
+          "caption": "inspiration drawn from the rich ship-building history of Dundee",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5oi9et80.jpg",
+          "thumb": "images/va-dundee/mx6a5oi9et80-thumb.jpg",
+          "w": 2400,
+          "h": 1600,
+          "caption": "backdrop wall and counter finished in cement panels made from mussel shell aggregates - upcycling from a local produce that Scotland also is known for.",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5o5hf73x.jpg",
+          "thumb": "images/va-dundee/mx6a5o5hf73x-thumb.jpg",
+          "w": 1920,
+          "h": 689,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5nz6wzlo.jpg",
+          "thumb": "images/va-dundee/mx6a5nz6wzlo-thumb.jpg",
+          "w": 2400,
+          "h": 1788,
+          "caption": "Steel-cladded counter with stepped detail resonates with the cliff-inspired architecture.",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5ot5i6ef.jpg",
+          "thumb": "images/va-dundee/mx6a5ot5i6ef-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5o3nyn4b.jpg",
+          "thumb": "images/va-dundee/mx6a5o3nyn4b-thumb.jpg",
+          "w": 2400,
+          "h": 1600,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/va-dundee/mx6a5obfc93q.jpg",
+          "thumb": "images/va-dundee/mx6a5obfc93q-thumb.jpg",
+          "w": 2400,
+          "h": 983,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5odjfk7a.jpg",
+          "thumb": "images/va-dundee/mx6a5odjfk7a-thumb.jpg",
+          "w": 1425,
+          "h": 1016,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5opi3225.jpg",
+          "thumb": "images/va-dundee/mx6a5opi3225-thumb.jpg",
+          "w": 2400,
+          "h": 1600,
+          "caption": "The vertical support draws its shape and detail from ship masts, translating the shipbuilding language into the architectural form of the wall bays.",
+          "full": true
+        },
+        {
+          "src": "images/va-dundee/mx6a5ovzjiwa.jpg",
+          "thumb": "images/va-dundee/mx6a5ovzjiwa-thumb.jpg",
+          "w": 2304,
+          "h": 1590,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/va-dundee/mx6a5nssg6xz.jpg",
+          "thumb": "images/va-dundee/mx6a5nssg6xz-thumb.jpg",
+          "w": 1500,
+          "h": 1171,
           "caption": "",
           "full": false
         }
