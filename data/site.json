@@ -27,7 +27,8 @@
       "va-dundee",
       "one-crest",
       "springer-nature",
-      "little-creatures"
+      "little-creatures",
+      "liverpool-office"
     ]
   },
   "cv": {
@@ -610,7 +611,7 @@
     },
     {
       "slug": "springer-nature",
-      "name": "Springer Nature",
+      "name": "Publisher's Workplace",
       "category": "workplace",
       "description": "Reconfiguration and refreshment of 9 floors of office spaces across two buildings, following a much needed change to facilitate the contemporary way of working.\n\nOriginally desk-heavy floorplates have been re-planned for agile working, with new breakout area, pockets of collaborative spaces and quiet work spaces.",
       "year": "2021",
@@ -783,6 +784,96 @@
           "thumb": "images/one-crest/mx6blbs5x8sr-thumb.jpg",
           "w": 720,
           "h": 1008,
+          "caption": "",
+          "full": false
+        }
+      ]
+    },
+    {
+      "slug": "liverpool-office",
+      "name": "Liverpool Office",
+      "category": "workplace",
+      "description": "Supporting its global teams with an essential presence in Northern UK, the Liverpool Office is designed to provide a dynamic and inspiring workspace.\n\nMoving away from the previously sterile and uninspiring office, the new design significantly elevates the work environment and thoughtfully tailored to support the team’s operations, encourage agile working and foster collaboration. ",
+      "year": "2024",
+      "theme": "light",
+      "images": [
+        {
+          "src": "images/liverpool-office/mx6ezzzpnjwk.jpg",
+          "thumb": "images/liverpool-office/mx6ezzzpnjwk-thumb.jpg",
+          "w": 2400,
+          "h": 1597,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/liverpool-office/mx6f007sekon.jpg",
+          "thumb": "images/liverpool-office/mx6f007sekon-thumb.jpg",
+          "w": 2400,
+          "h": 1440,
+          "caption": "The floorplate flows seamlessly from Front of House to Back of House, with a waiting lounge in place of a traditional reception, in response to the client’s brief.",
+          "full": true
+        },
+        {
+          "src": "images/liverpool-office/mx6ezzgc81t4.jpg",
+          "thumb": "images/liverpool-office/mx6ezzgc81t4-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/liverpool-office/mx6f00e62plr.jpg",
+          "thumb": "images/liverpool-office/mx6f00e62plr-thumb.jpg",
+          "w": 2048,
+          "h": 1536,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/liverpool-office/mx6f00b1b1fh.jpg",
+          "thumb": "images/liverpool-office/mx6f00b1b1fh-thumb.jpg",
+          "w": 1536,
+          "h": 2048,
+          "caption": "A subtle shift in palette defines the transition between the front and back of house. The waiting lounge adopts an understated palette. Further into the office, the palette becomes richer and more dynamic to the staff areas.",
+          "full": true
+        },
+        {
+          "src": "images/liverpool-office/mx6f7ex3vi9d.jpg",
+          "thumb": "images/liverpool-office/mx6f7ex3vi9d-thumb.jpg",
+          "w": 1818,
+          "h": 1287,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/liverpool-office/mx6f00kd8rm3.jpg",
+          "thumb": "images/liverpool-office/mx6f00kd8rm3-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/liverpool-office/mx6ezzo8apuh.jpg",
+          "thumb": "images/liverpool-office/mx6ezzo8apuh-thumb.jpg",
+          "w": 1800,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/liverpool-office/mx6f7eugtbj7.jpg",
+          "thumb": "images/liverpool-office/mx6f7eugtbj7-thumb.jpg",
+          "w": 1191,
+          "h": 842,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/liverpool-office/mx6f00hvhafu.jpg",
+          "thumb": "images/liverpool-office/mx6f00hvhafu-thumb.jpg",
+          "w": 2400,
+          "h": 1350,
           "caption": "",
           "full": false
         }
