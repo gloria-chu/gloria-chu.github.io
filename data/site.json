@@ -82,6 +82,120 @@
   },
   "projects": [
     {
+      "slug": "m",
+      "name": "M+",
+      "category": "cultural",
+      "description": "M+ Museum stands as a landmark of contemporary visual culture, designed by Herzog & de Meuron. With its striking architectural presence and mission to inspire creativity, M+ demands equally thoughtful and immersive interior spaces.\n\nAs a Hong Kong native, working on this project from London is especially meaningful, allowing me to contribute, celebrate and take pride in the rich cultural heritage of my hometown.\n\nAs part of the appointed interior team, we help shape this iconic project through the design of its two museum shops - crafting retail environments that echo the museum’s bold identity while offering visitors a seamless and inspiring extension of their cultural experience.",
+      "year": "",
+      "theme": "light",
+      "images": [
+        {
+          "src": "images/m/mx3kkxgmv0ys.jpg",
+          "thumb": "images/m/mx3kkxgmv0ys-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keq2uzpjn.jpg",
+          "thumb": "images/m/mx3keq2uzpjn-thumb.jpg",
+          "w": 1501,
+          "h": 1000,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqrompw2.jpg",
+          "thumb": "images/m/mx3keqrompw2-thumb.jpg",
+          "w": 2400,
+          "h": 982,
+          "caption": "pavilions are created as anchor points to break up the vast shop space. Identifying zones and focuses for more effective circulation and product arrangement.",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqbgcfqk.jpg",
+          "thumb": "images/m/mx3keqbgcfqk-thumb.jpg",
+          "w": 2400,
+          "h": 1192,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3kequhwwmz.jpg",
+          "thumb": "images/m/mx3kequhwwmz-thumb.jpg",
+          "w": 2400,
+          "h": 982,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3klmmv8uft.jpg",
+          "thumb": "images/m/mx3klmmv8uft-thumb.jpg",
+          "w": 1535,
+          "h": 2048,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3km9qhejk8.jpg",
+          "thumb": "images/m/mx3km9qhejk8-thumb.jpg",
+          "w": 736,
+          "h": 1103,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keqogxoqo.jpg",
+          "thumb": "images/m/mx3keqogxoqo-thumb.jpg",
+          "w": 2400,
+          "h": 1798,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3ko73ubf5h.jpg",
+          "thumb": "images/m/mx3ko73ubf5h-thumb.jpg",
+          "w": 1600,
+          "h": 1102,
+          "caption": "M+ is a museum that focuses on local and Asian culture, it is important that our design is also rooted in and inspired by the local life and elements.",
+          "full": false
+        },
+        {
+          "src": "images/m/mx3keq0dllsv.jpg",
+          "thumb": "images/m/mx3keq0dllsv-thumb.jpg",
+          "w": 1920,
+          "h": 1166,
+          "caption": "Pai Dong - 排檔 is a type of traditional street stall in Hong Kong, always painted in a specific shade of green. They can be folded up into a box that occupies a tiny footprint, yet when unfolded, it expands into an array of functional shop space. We have taken inspiration from its adaptability, given it a twist and developed a series of versatile retail / VM space.",
+          "full": false
+        },
+        {
+          "src": "images/m/mx61tpb5xmii.jpg",
+          "thumb": "images/m/mx61tpb5xmii-thumb.jpg",
+          "w": 1418,
+          "h": 1418,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/m/mx61xio6ppck.jpg",
+          "thumb": "images/m/mx61xio6ppck-thumb.jpg",
+          "w": 2400,
+          "h": 1601,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/m/mx61xp8wuip0.jpg",
+          "thumb": "images/m/mx61xp8wuip0-thumb.jpg",
+          "w": 736,
+          "h": 1111,
+          "caption": "",
+          "full": false
+        }
+      ]
+    },
+    {
       "slug": "project-01",
       "name": "project 01",
       "category": "workplace",
@@ -116,104 +230,6 @@
       "year": "[year]",
       "theme": "light",
       "images": []
-    },
-    {
-      "slug": "m",
-      "name": "M+",
-      "category": "cultural",
-      "description": "M+ Museum stands as a landmark of contemporary visual culture, designed by Herzog & de Meuron. With its striking architectural presence and mission to inspire creativity M+ demands equally thoughtful and immersive interior spaces.\n\nAs a Hong Kong native, working on this project from London is especially meaningful to me, as it allows me to contribute, celebrate and take pride in the rich cultural heritage of my hometown. As part of the appointed interior team, we contribute to this iconic project by designing the two museum shops - crafting retail environments that echo the museum’s bold identity while offering visitors a seamless and inspiring extension of their cultural experience.",
-      "year": "",
-      "theme": "light",
-      "images": [
-        {
-          "src": "images/m/mx3kkxgmv0ys.jpg",
-          "thumb": "images/m/mx3kkxgmv0ys-thumb.jpg",
-          "w": 2400,
-          "h": 1800,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keq2uzpjn.jpg",
-          "thumb": "images/m/mx3keq2uzpjn-thumb.jpg",
-          "w": 1501,
-          "h": 1000,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keqbgcfqk.jpg",
-          "thumb": "images/m/mx3keqbgcfqk-thumb.jpg",
-          "w": 2400,
-          "h": 1192,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keqrompw2.jpg",
-          "thumb": "images/m/mx3keqrompw2-thumb.jpg",
-          "w": 2400,
-          "h": 982,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3klmmv8uft.jpg",
-          "thumb": "images/m/mx3klmmv8uft-thumb.jpg",
-          "w": 1535,
-          "h": 2048,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3km9qhejk8.jpg",
-          "thumb": "images/m/mx3km9qhejk8-thumb.jpg",
-          "w": 736,
-          "h": 1103,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keqogxoqo.jpg",
-          "thumb": "images/m/mx3keqogxoqo-thumb.jpg",
-          "w": 2400,
-          "h": 1798,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3kequhwwmz.jpg",
-          "thumb": "images/m/mx3kequhwwmz-thumb.jpg",
-          "w": 2400,
-          "h": 982,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3ko73ubf5h.jpg",
-          "thumb": "images/m/mx3ko73ubf5h-thumb.jpg",
-          "w": 1600,
-          "h": 1102,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3keq0dllsv.jpg",
-          "thumb": "images/m/mx3keq0dllsv-thumb.jpg",
-          "w": 1920,
-          "h": 1166,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/m/mx3kmy77aasx.jpg",
-          "thumb": "images/m/mx3kmy77aasx-thumb.jpg",
-          "w": 2400,
-          "h": 1697,
-          "caption": "",
-          "full": false
-        }
-      ]
     },
     {
       "slug": "project-05",
