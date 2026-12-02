@@ -806,20 +806,20 @@
           "full": true
         },
         {
-          "src": "images/liverpool-office/mx6f007sekon.jpg",
-          "thumb": "images/liverpool-office/mx6f007sekon-thumb.jpg",
-          "w": 2400,
-          "h": 1440,
-          "caption": "The floorplate flows seamlessly from Front of House to Back of House, with a waiting lounge in place of a traditional reception, in response to the client’s brief.",
-          "full": true
-        },
-        {
           "src": "images/liverpool-office/mx6ezzgc81t4.jpg",
           "thumb": "images/liverpool-office/mx6ezzgc81t4-thumb.jpg",
           "w": 1920,
           "h": 1080,
           "caption": "",
           "full": false
+        },
+        {
+          "src": "images/liverpool-office/mx6f007sekon.jpg",
+          "thumb": "images/liverpool-office/mx6f007sekon-thumb.jpg",
+          "w": 2400,
+          "h": 1440,
+          "caption": "The floorplate flows seamlessly from Front of House to Back of House, with a waiting lounge in place of a traditional reception, in response to the client’s brief.",
+          "full": true
         },
         {
           "src": "images/liverpool-office/mx6f00e62plr.jpg",
