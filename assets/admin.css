@@ -71,10 +71,13 @@ h3.sub { font-size: 15px; margin: 0; }
 .ic .badge { position: absolute; left: 6px; top: 6px; background: rgba(31,49,49,.85); color: #fff; font-size: 11px; padding: 2px 6px; border-radius: 4px; }
 .ic .ctrl { display: flex; gap: 4px; align-items: center; }
 .ic .ctrl .grow { flex: 1; }
+.toggle { border: 1px solid var(--line); background: var(--card); border-radius: 15px; height: 30px; padding: 0 10px; font-size: 12px; white-space: nowrap; }
+.toggle:hover { border-color: var(--accent); }
+.toggle.on { background: var(--ink); color: #fff; border-color: var(--ink); }
 .ic input[type=text] { font-size: 13px; padding: 6px 8px; }
 .preview-wrap { background: var(--pv-bg, #efe3dc); border-radius: 8px; padding: 12px; overflow-x: auto; }
-.preview { display: flex; gap: 6px; height: 200px; }
-.preview .pc { display: flex; flex-direction: column; gap: 6px; flex: 0 0 auto; }
+.preview { display: flex; gap: 3px; height: 200px; }
+.preview .pc { display: flex; flex-direction: column; gap: 3px; flex: 0 0 auto; }
 .preview img { display: block; object-fit: cover; }
 
 /* list editors */

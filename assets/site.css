@@ -8,7 +8,7 @@
   --lc: lowercase;
   --pad: 32px;
   --banner-h: 512px;
-  --gap: 12px;
+  --gap: 6px;
 }
 * { box-sizing: border-box; }
 html { background: var(--bg); }

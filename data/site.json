@@ -4,7 +4,8 @@
     "colors": {
       "darkBg": "#1f3131",
       "lightBg": "#efe3dc",
-      "text": "#b56947"
+      "textDark": "#b56947",
+      "textLight": "#b56947"
     },
     "defaultTheme": "dark",
     "titleFont": "Antonio",

@@ -1,6 +1,6 @@
 /* Private editor: edit content in the browser, then Publish commits it to GitHub. */
 (function () {
-  const { CATEGORIES, TITLE_FONTS, BODY_FONTS, applySettings, packColumns, columnLayout, esc } = window.GC;
+  const { textColour, CATEGORIES, TITLE_FONTS, BODY_FONTS, applySettings, packColumns, columnLayout, esc } = window.GC;
   const app = document.getElementById('app');
   const API = 'https://api.github.com';
 
@@ -79,7 +79,11 @@
   }
   function normalise() {
     data.settings = data.settings || {};
-    data.settings.colors = data.settings.colors || { darkBg: '#1f3131', lightBg: '#efe3dc', text: '#b56947' };
+    data.settings.colors = data.settings.colors || { darkBg: '#1f3131', lightBg: '#efe3dc', textDark: '#b56947', textLight: '#b56947' };
+    const col = data.settings.colors;
+    if (!col.textDark) col.textDark = col.text || '#b56947';
+    if (!col.textLight) col.textLight = col.text || '#b56947';
+    delete col.text;
     data.settings.titleSize = data.settings.titleSize || { min: 50, vw: 7, max: 105 };
     data.home = data.home || { intro: '', selected: [] };
     data.home.selected = data.home.selected || [];
@@ -315,7 +319,7 @@
       </div>
       <div class="card stack">
         <div><h2 class="sec">images</h2>
-        <p class="hint">images are paired top + bottom, in order: 1 & 2 make the first column, 3 & 4 the next… drag cards (or use ← →) to change the pairing. tick <b>full height</b> to give an image a column of its own. the first image is also the homepage tile. photos are resized for the web automatically.</p></div>
+        <p class="hint">images are paired top + bottom, in order: 1 & 2 make the first column, 3 & 4 the next… drag cards (or use ← →) to change the pairing. press <b>full column</b> to give an image a column of its own (the column takes the image's width and stays aligned with the banner). the first image is also the homepage tile. photos are resized for the web automatically.</p></div>
         <div class="drop" id="drop">click to choose images, or drag them here<input type="file" id="file" accept="image/*" multiple hidden></div>
         <div class="imgs" id="imgs"></div>
         ${p.images.length ? `<div><h3 class="sub" style="margin-bottom:8px">banner preview</h3><div class="preview-wrap" id="pvw"><div class="preview" id="pv"></div></div></div>` : ''}
@@ -358,7 +362,7 @@
         <div class="ctrl">
           <button class="icon" data-act="left" title="move earlier" ${i === 0 ? 'disabled' : ''}>←</button>
           <button class="icon" data-act="right" title="move later" ${i === p.images.length - 1 ? 'disabled' : ''}>→</button>
-          <label class="check grow" style="font-size:13px;justify-content:center"><input type="checkbox" data-act="full" ${img.full ? 'checked' : ''}> full height</label>
+          <button type="button" class="toggle grow${img.full ? ' on' : ''}" data-act="full" aria-pressed="${img.full ? 'true' : 'false'}" title="give this image a column of its own">${img.full ? '■ full column' : '▤ 2 per column'}</button>
           <button class="icon" data-act="del" title="delete image" style="color:var(--danger)">✕</button>
         </div>
         <input type="text" data-act="cap" placeholder="caption (optional)" value="${esc(img.caption || '')}">
@@ -367,7 +371,7 @@
       const i = +card.dataset.i, img = p.images[i];
       $('[data-act=left]', card).onclick = () => { move(p.images, i, -1); markDirty(); render(); };
       $('[data-act=right]', card).onclick = () => { move(p.images, i, 1); markDirty(); render(); };
-      $('[data-act=full]', card).onchange = (e) => { img.full = e.target.checked; markDirty(); render(); };
+      $('[data-act=full]', card).onclick = () => { img.full = !img.full; markDirty(); render(); };
       $('[data-act=del]', card).onclick = () => { if (!confirm('delete this image?')) return; forgetImage(img); p.images.splice(i, 1); markDirty(); render(); };
       $('[data-act=cap]', card).oninput = (e) => { img.caption = e.target.value; markDirty(); };
       // drag to reorder
@@ -390,7 +394,7 @@
     if (pv) {
       $('#pvw').style.setProperty('--pv-bg', p.theme === 'light' ? data.settings.colors.lightBg : data.settings.colors.darkBg);
       pv.innerHTML = cols.map((c) => {
-        const { w, hs } = columnLayout(c, 200, 6);
+        const { w, hs } = columnLayout(c, 200, 3);
         return `<div class="pc" style="width:${w}px">${c.map((img, r) => `<img src="${esc(src(img.thumb || img.src))}" style="width:${w}px;height:${hs[r]}px" alt="">`).join('')}</div>`;
       }).join('');
     }
@@ -483,7 +487,8 @@
     page.innerHTML = `<div class="stack" style="max-width:900px">
       <div class="card stack">
         <h2 class="sec">colours</h2>
-        <div class="row">${colour('darkBg', 'dark background')}${colour('lightBg', 'light background')}${colour('text', 'text colour')}</div>
+        <div class="row">${colour('darkBg', 'dark background')}${colour('textDark', 'text on dark')}</div>
+        <div class="row">${colour('lightBg', 'light background')}${colour('textLight', 'text on light')}</div>
         <label class="f" style="max-width:260px"><span><b>site-wide theme</b> (cv page; the homepage is always dark)</span><select id="s-theme"><option value="dark">dark</option><option value="light">light</option></select></label>
       </div>
       <div class="card stack">
@@ -513,8 +518,8 @@
       </div>
     </div>`;
     const preview = () => {
-      applySettings(s, 'dark', $('#sd')); $('#sd').style.background = c.darkBg; $('#sd').style.color = c.text;
-      applySettings(s, 'light', $('#sl')); $('#sl').style.background = c.lightBg; $('#sl').style.color = c.text;
+      applySettings(s, 'dark', $('#sd')); $('#sd').style.background = c.darkBg; $('#sd').style.color = textColour(c, 'dark');
+      applySettings(s, 'light', $('#sl')); $('#sl').style.background = c.lightBg; $('#sl').style.color = textColour(c, 'light');
     };
     $$('[data-c]', page).forEach((inp) => {
       const k = inp.dataset.c, txt = $(`[data-ct=${k}]`, page);

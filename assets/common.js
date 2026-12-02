@@ -26,10 +26,15 @@ window.GC = (function () {
     body: "'Helvetica Neue', Helvetica, Arial, sans-serif"
   };
   const CATEGORIES = [
-    { id: 'workplace', label: 'workplace projects', short: 'workplace' },
-    { id: 'cultural', label: 'cultural projects', short: 'cultural' },
-    { id: 'fnb', label: 'f&b projects', short: 'f&b' }
+    { id: 'workplace', label: 'workplace', short: 'workplace' },
+    { id: 'cultural', label: 'cultural destination', short: 'cultural destination' },
+    { id: 'fnb', label: 'hospitality', short: 'hospitality' }
   ];
+
+  /* text colour for a theme (older content had one shared colour) */
+  function textColour(c, theme) {
+    return (theme === 'light' ? c.textLight : c.textDark) || c.text || '#b56947';
+  }
 
   function fontParam(name, weights) {
     return 'family=' + name.replace(/ /g, '+') + (weights ? ':wght@' + weights : '');
@@ -57,7 +62,7 @@ window.GC = (function () {
     const c = s.colors || {};
     const st = root.style;
     st.setProperty('--bg', theme === 'light' ? c.lightBg : c.darkBg);
-    st.setProperty('--fg', c.text);
+    st.setProperty('--fg', textColour(c, theme));
     const tf = s.titleFont || 'Antonio';
     st.setProperty('--title-font', `'${tf}', ${FALLBACK.title}`);
     st.setProperty('--body-font', !s.bodyFont || s.bodyFont === 'Helvetica' ? FALLBACK.body : `'${s.bodyFont}', ${FALLBACK.body}`);
@@ -113,5 +118,5 @@ window.GC = (function () {
 
   function pad2(n) { return '(' + String(n).padStart(2, '0') + ')'; }
 
-  return { TITLE_FONTS, BODY_FONTS, CATEGORIES, applySettings, packColumns, columnLayout, esc, paras, pad2 };
+  return { textColour, TITLE_FONTS, BODY_FONTS, CATEGORIES, applySettings, packColumns, columnLayout, esc, paras, pad2 };
 })();

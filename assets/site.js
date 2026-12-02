@@ -144,7 +144,7 @@
     }).join('')}</div>`).join('');
     const sizeBanner = () => {
       const H = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--banner-h')) || 512;
-      const gap = 12;
+      const gap = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--gap')) || 6;
       strip.querySelectorAll('.bcol').forEach((el, ci) => {
         const { w, hs } = columnLayout(cols[ci], H, gap);
         el.style.width = w + 'px';
