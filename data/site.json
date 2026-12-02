@@ -24,7 +24,9 @@
       "m",
       "mr-mrs-fox",
       "issaya",
-      "va-dundee"
+      "va-dundee",
+      "one-crest",
+      "springer-nature"
     ]
   },
   "cv": {
@@ -568,6 +570,120 @@
           "thumb": "images/one-crest/mx6blbs5x8sr-thumb.jpg",
           "w": 720,
           "h": 1008,
+          "caption": "",
+          "full": false
+        }
+      ]
+    },
+    {
+      "slug": "springer-nature",
+      "name": "Springer Nature",
+      "category": "workplace",
+      "description": "Reconfiguration and refreshment of 9 floors of office spaces across two buildings, following a much needed change to facilitate the contemporary way of working.\n\nOriginally desk-heavy floorplates have been re-planned for agile working, with new breakout area, pockets of collaborative spaces and quiet work spaces.",
+      "year": "2021",
+      "theme": "light",
+      "images": [
+        {
+          "src": "images/springer-nature/mx6ceoyy7h1t.jpg",
+          "thumb": "images/springer-nature/mx6ceoyy7h1t-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/springer-nature/mx6ceokmeq1f.jpg",
+          "thumb": "images/springer-nature/mx6ceokmeq1f-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "The library at the atrium houses a curated collection of books and publications, reflecting the client’s identity as a publisher while enhancing the culture of reading and discovery.",
+          "full": true
+        },
+        {
+          "src": "images/springer-nature/mx6ceqn1lv4a.jpg",
+          "thumb": "images/springer-nature/mx6ceqn1lv4a-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6cep5xu9lz.jpg",
+          "thumb": "images/springer-nature/mx6cep5xu9lz-thumb.jpg",
+          "w": 2400,
+          "h": 1602,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceqr8tthe.jpg",
+          "thumb": "images/springer-nature/mx6ceqr8tthe-thumb.jpg",
+          "w": 2400,
+          "h": 1085,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6cepbx0d5v.jpg",
+          "thumb": "images/springer-nature/mx6cepbx0d5v-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceplhv99m.jpg",
+          "thumb": "images/springer-nature/mx6ceplhv99m-thumb.jpg",
+          "w": 2400,
+          "h": 1602,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/springer-nature/mx6ceq3a7h8s.jpg",
+          "thumb": "images/springer-nature/mx6ceq3a7h8s-thumb.jpg",
+          "w": 2400,
+          "h": 1602,
+          "caption": "new lockers and collaborative spaces are carved out to suit today's way of working",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceq8lk3uf.jpg",
+          "thumb": "images/springer-nature/mx6ceq8lk3uf-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceqds1mjz.jpg",
+          "thumb": "images/springer-nature/mx6ceqds1mjz-thumb.jpg",
+          "w": 1800,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceo62tqme.jpg",
+          "thumb": "images/springer-nature/mx6ceo62tqme-thumb.jpg",
+          "w": 1963,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceqvm1i7k.jpg",
+          "thumb": "images/springer-nature/mx6ceqvm1i7k-thumb.jpg",
+          "w": 2400,
+          "h": 1708,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceqif77ns.jpg",
+          "thumb": "images/springer-nature/mx6ceqif77ns-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
           "caption": "",
           "full": false
         }
