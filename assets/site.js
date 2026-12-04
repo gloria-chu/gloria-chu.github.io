@@ -91,6 +91,13 @@
   }
 
   /* ---------- project page ---------- */
+  function recognition(p) {
+    const rows = (p.showRecognition && p.recognition || []).filter((r) => r.years || r.text);
+    if (!rows.length) return '';
+    return `<div class="proj-rec lc"><h2>recognition &amp; publications</h2>
+      <div class="grid">${rows.map((r) => `<span>${esc(r.years)}</span><span>${esc(r.text)}</span>`).join('')}</div></div>`;
+  }
+
   function renderProject(data) {
     const s = data.settings;
     const slug = new URLSearchParams(location.search).get('p');
@@ -112,6 +119,7 @@
           <div class="left">
             <h1 class="title">${esc(p.name)}</h1>
             <div class="desc lc">${paras(p.description)}</div>
+            ${recognition(p)}
           </div>
           <div class="facts lc"><span>${esc(cat ? cat.short : '')}</span><span>${esc(p.year || '')}</span>${flat.length > 2 ? '<span>swipe →</span>' : ''}</div>
         </section>

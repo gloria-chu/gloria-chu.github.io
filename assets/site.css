@@ -81,6 +81,9 @@ p { margin: 0; }
 .proj-head .left { display: flex; flex-direction: column; gap: 20px; max-width: 760px; }
 .proj-head .desc { max-width: 540px; display: flex; flex-direction: column; gap: .8em; }
 .proj-head .facts { display: flex; gap: 24px; }
+.proj-rec { max-width: 540px; display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.proj-rec h2 { margin: 0; font-size: inherit; font-weight: 400; padding-bottom: 6px; border-bottom: 1px solid var(--fg); }
+.proj-rec .grid { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 4px 16px; }
 .strip {
   display: flex; gap: var(--gap); height: calc(var(--banner-h) + 14px);
   overflow-x: auto; overflow-y: hidden; scroll-snap-type: x proximity;

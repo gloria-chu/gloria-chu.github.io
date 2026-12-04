@@ -299,6 +299,11 @@
 
   function renderProjectEditor(box, p) {
     const featured = data.home.selected.includes(p.slug);
+    p.recognition = p.recognition || [];
+    const rec = p.showRecognition
+      ? listEditor('recognition & publications', 'shown under the description, above the images. switch off to hide it (your entries are kept).', p.recognition,
+        [{ key: 'years', ph: 'year', cls: 'yrs' }, { key: 'text', ph: 'award, feature or publication' }], () => ({ years: '', text: '' }))
+      : null;
     box.innerHTML = `<div class="stack">
       <div class="card stack">
         <div class="row" style="justify-content:space-between;align-items:center">
@@ -316,7 +321,12 @@
         </div>
         <label class="check"><input type="checkbox" id="p-feat" ${featured ? 'checked' : ''}> show in "selected work" on the homepage</label>
         <label class="f"><span><b>description</b> — leave an empty line between paragraphs</span><textarea id="p-desc"></textarea></label>
+        <div class="row" style="align-items:center">
+          <button type="button" class="toggle${p.showRecognition ? ' on' : ''}" id="p-rec" aria-pressed="${p.showRecognition ? 'true' : 'false'}" style="flex:0 0 auto">${p.showRecognition ? '■ recognition & publications: on' : '□ recognition & publications: off'}</button>
+          <p class="hint" style="flex:1 1 200px">turn on if this project won awards or was featured in publications.</p>
+        </div>
       </div>
+      ${rec ? rec.html : ''}
       <div class="card stack">
         <div><h2 class="sec">images</h2>
         <p class="hint">images are paired top + bottom, in order: 1 & 2 make the first column, 3 & 4 the next… drag cards (or use ← →) to change the pairing. press <b>full column</b> to give an image a column of its own (the column takes the image's width and stays aligned with the banner). the first image is also the homepage tile. photos are resized for the web automatically.</p></div>
@@ -330,6 +340,12 @@
     bind($('#p-year'), p, 'year');
     bind($('#p-theme'), p, 'theme', { rerender: true });
     bind($('#p-desc'), p, 'description');
+    $('#p-rec').onclick = () => {
+      p.showRecognition = !p.showRecognition;
+      if (p.showRecognition && !p.recognition.length) p.recognition.push({ years: '', text: '' });
+      markDirty(); render();
+    };
+    if (rec) rec.wire();
     $('#p-feat').onchange = (e) => {
       const sel = data.home.selected;
       if (e.target.checked) { if (!sel.includes(p.slug)) sel.push(p.slug); }
