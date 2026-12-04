@@ -15,7 +15,7 @@
         ? list.map((p) => `<a href="${projectUrl(p)}">${esc(p.name)}</a>`).join('')
         : '<span class="empty">coming soon</span>';
       return `<div class="dd">
-        <button type="button" aria-expanded="false" data-dd>${esc(c.label)}<sup>${pad2(list.length)}</sup></button>
+        <button type="button" aria-expanded="false" data-dd>${esc(c.label)}</button>
         <div class="dd-menu" hidden>${items}</div>
       </div>`;
     }).join('');
@@ -215,7 +215,7 @@
         </section>
         ${cv.experience && cv.experience.length ? `<section><h2>work experience</h2><div class="grid">${rows(cv.experience)}</div></section>` : ''}
         ${cv.skills && cv.skills.length ? `<section><h2>skills</h2><ul>${cv.skills.map((x) => `<li>— ${esc(x)}</li>`).join('')}</ul></section>` : ''}
-        ${cv.awards && cv.awards.length ? `<section><h2>awards</h2><div class="grid">${rows(cv.awards)}</div></section>` : ''}
+        ${cv.awards && cv.awards.length ? `<section><h2>recognition &amp; publications</h2><div class="grid">${rows(cv.awards)}</div></section>` : ''}
       </main>
     </div>`;
     wireHeader();

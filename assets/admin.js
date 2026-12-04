@@ -465,7 +465,7 @@
       listEditor('contact links', 'for email use <b>mailto:you@example.com</b> as the link.', cv.links, [{ key: 'label', ph: 'label, e.g. instagram' }, { key: 'url', ph: 'link, e.g. https://instagram.com/…' }], () => ({ label: '', url: '' })),
       listEditor('work experience', null, cv.experience, [{ key: 'years', ph: 'years, e.g. 2022 – present', cls: 'yrs' }, { key: 'text', ph: 'studio — role' }], () => ({ years: '', text: '' })),
       listEditor('skills', null, cv.skills, [{ ph: 'skill' }], ''),
-      listEditor('awards', null, cv.awards, [{ key: 'years', ph: 'year', cls: 'yrs' }, { key: 'text', ph: 'award — project' }], () => ({ years: '', text: '' }))
+      listEditor('recognition & publications', null, cv.awards, [{ key: 'years', ph: 'year', cls: 'yrs' }, { key: 'text', ph: 'award, feature or publication — project' }], () => ({ years: '', text: '' }))
     ];
     page.innerHTML = `<div class="stack" style="max-width:860px">
       <div class="card stack">
