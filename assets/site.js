@@ -219,8 +219,9 @@
           <div class="links">${(cv.links || []).filter((l) => l.url).map(link).join('')}</div>
         </section>
         ${cv.experience && cv.experience.length ? `<section><h2>work experience</h2><div class="grid">${rows(cv.experience)}</div></section>` : ''}
+        ${cv.qualifications && cv.qualifications.length ? `<section><h2>qualifications</h2><div class="grid narrow">${rows(cv.qualifications)}</div></section>` : ''}
         ${cv.skills && cv.skills.length ? `<section><h2>skills</h2><ul>${cv.skills.map((x) => `<li>— ${esc(x)}</li>`).join('')}</ul></section>` : ''}
-        ${cv.awards && cv.awards.length ? `<section><h2>recognition &amp; publications</h2><div class="grid">${rows(cv.awards)}</div></section>` : ''}
+        ${cv.awards && cv.awards.length ? `<section><h2>recognition &amp; publications</h2><div class="grid narrow">${rows(cv.awards)}</div></section>` : ''}
       </main>
     </div>`;
     wireHeader();

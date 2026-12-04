@@ -116,6 +116,7 @@ p { margin: 0; }
 .cv .links a { text-decoration: underline; text-underline-offset: 3px; }
 .cv h2 { margin: 0 0 4px; font-size: inherit; font-weight: 400; padding-bottom: 8px; border-bottom: 1px solid var(--fg); }
 .cv .grid { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 8px 16px; }
+.cv .grid.narrow { grid-template-columns: 72px minmax(0, 1fr); } /* year-only lists */
 .cv ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
 
 /* ---------- discourage saving images ---------- */
@@ -141,7 +142,7 @@ img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -we
   .hero { padding: 72px 0 64px; }
   .proj-head { padding: 64px var(--pad) 56px; }
   .cv { padding-top: 64px; gap: 44px; }
-  .cv .grid { grid-template-columns: 1fr; gap: 0; }
+  .cv .grid, .cv .grid.narrow { grid-template-columns: 1fr; gap: 0; }
   .cv .grid > :nth-child(even) { margin-bottom: 10px; }
   .lightbox .stage { gap: 4px; }
   .lightbox .stage > button { padding: 8px 4px; }

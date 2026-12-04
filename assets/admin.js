@@ -88,7 +88,7 @@
     data.home = data.home || { intro: '', selected: [] };
     data.home.selected = data.home.selected || [];
     data.cv = data.cv || {};
-    ['links', 'experience', 'skills', 'awards'].forEach((k) => { data.cv[k] = data.cv[k] || []; });
+    ['links', 'experience', 'qualifications', 'skills', 'awards'].forEach((k) => { data.cv[k] = data.cv[k] || []; });
     data.projects = data.projects || [];
     data.projects.forEach((p) => { p.images = p.images || []; });
   }
@@ -464,6 +464,7 @@
     const parts = [
       listEditor('contact links', 'for email, just type your address as the link (e.g. you@example.com). the page shows the address itself.', cv.links, [{ key: 'label', ph: 'label, e.g. instagram' }, { key: 'url', ph: 'link, e.g. https://instagram.com/…' }], () => ({ label: '', url: '' })),
       listEditor('work experience', null, cv.experience, [{ key: 'years', ph: 'years, e.g. 2022 – present', cls: 'yrs' }, { key: 'text', ph: 'studio — role' }], () => ({ years: '', text: '' })),
+      listEditor('qualifications', null, cv.qualifications, [{ key: 'years', ph: 'year', cls: 'yrs' }, { key: 'text', ph: 'qualification — school or institution' }], () => ({ years: '', text: '' })),
       listEditor('skills', null, cv.skills, [{ ph: 'skill' }], ''),
       listEditor('recognition & publications', null, cv.awards, [{ key: 'years', ph: 'year', cls: 'yrs' }, { key: 'text', ph: 'award, feature or publication — project' }], () => ({ years: '', text: '' }))
     ];
