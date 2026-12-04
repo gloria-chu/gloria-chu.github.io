@@ -408,7 +408,14 @@
           "caption": "",
           "full": false
         }
-      ]
+      ],
+      "recognition": [
+        {
+          "years": "2016",
+          "text": "Perspective Magazine"
+        }
+      ],
+      "showRecognition": true
     },
     {
       "slug": "va-dundee",
@@ -750,7 +757,14 @@
           "caption": "",
           "full": false
         }
-      ]
+      ],
+      "recognition": [
+        {
+          "years": "2021",
+          "text": " Mixology21 Project of the Year Finalist"
+        }
+      ],
+      "showRecognition": true
     },
     {
       "slug": "one-crest",
@@ -906,7 +920,14 @@
           "caption": "",
           "full": false
         }
-      ]
+      ],
+      "recognition": [
+        {
+          "years": "2024",
+          "text": "Mix Awards North 2024 Project of the Year Finalist"
+        }
+      ],
+      "showRecognition": true
     }
   ]
 }
