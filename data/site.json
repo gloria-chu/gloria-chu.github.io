@@ -59,18 +59,26 @@
       }
     ],
     "skills": [
-      "[skill, e.g. space planning]",
-      "[skill, e.g. FF&E specification]",
-      "[software, e.g. revit, sketchup, adobe suite]"
+      "Client Liaison, Establishing Brief, Space Planning, Concept Design, Presentation & Pitching, Design Development, Finishes & Material Specification, Technical Documentation (Tendering), FF&E Specification & Costing, Internal & External Coordination, Drawing Approval, Site Coordination, Project Delivery",
+      "Revit, AutoCAD, SketchUp, Enscape, Vectorworks, Photoshop, Illustrator, InDesign, Microsoft Office",
+      "Language: Cantonese, English, Mandarin "
     ],
     "awards": [
       {
-        "years": "[year]",
-        "text": "[award name — project]"
+        "years": "2026",
+        "text": "Better Future London Design Awards 2026 Gold "
       },
       {
-        "years": "[year]",
-        "text": "[award name — project]"
+        "years": "2024",
+        "text": "Mix Awards North 2024 Project of the Year Finalist"
+      },
+      {
+        "years": "2021",
+        "text": "Mixology21 Project of the Year Finalist"
+      },
+      {
+        "years": "2016",
+        "text": "Perspective Magazine "
       }
     ]
   },
