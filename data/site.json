@@ -46,21 +46,40 @@
     ],
     "experience": [
       {
-        "years": "[2022 – present]",
-        "text": "[studio name] — [role]"
+        "years": "May 2020 - Current",
+        "text": "Hermantes Studio, London — Senior Interior Designer"
       },
       {
-        "years": "[2019 – 2022]",
-        "text": "[studio name] — [role]"
+        "years": "Aug 2019 - Apr 2020",
+        "text": "Fusion Design & Architecture, London — Senior Interior Designer"
       },
       {
-        "years": "[2017 – 2019]",
-        "text": "[studio name] — [role]"
+        "years": "Nov 2016 - Aug 2019",
+        "text": "Lumsden Design, London — Mid-weight & Senior Interior Designer"
+      },
+      {
+        "years": "Jul 2014 - Oct 2016",
+        "text": "Charlie & Rose, Hong Kong — Interior Designer"
+      },
+      {
+        "years": "Jul 2011 - Jun 2014",
+        "text": "HBO+EMTB, Hong Kong — Interior Designer"
+      },
+      {
+        "years": "Jun-Aug 2010",
+        "text": "KLAB. Kinetic Lab of Architecture, Athens — Summer Internship"
+      },
+      {
+        "years": "Jun-Aug 2008",
+        "text": "HOK Asia Pacific, Hong Kong — Summer Internship"
       }
     ],
     "skills": [
-      "Client Liaison, Establishing Brief, Space Planning, Concept Design, Presentation & Pitching, Design Development, Finishes & Material Specification, Technical Documentation (Tendering), FF&E Specification & Costing, Internal & External Coordination, Drawing Approval, Site Coordination, Project Delivery",
-      "Revit, AutoCAD, SketchUp, Enscape, Vectorworks, Photoshop, Illustrator, InDesign, Microsoft Office",
+      "Client Liaison, Establishing Brief, Space Planning, Concept Design, Presentation & Pitching, ",
+      "Design Development, Finishes & Material Specification, Technical Documentation (Tendering),",
+      " FF&E Specification & Costing, Internal & External Coordination, Drawing Approvals, ",
+      "Site Coordination and Project Delivery",
+      "Softwares: Revit, AutoCAD, SketchUp, Enscape, Photoshop, Illustrator, InDesign, Microsoft Office",
       "Language: Cantonese, English, Mandarin "
     ],
     "awards": [
