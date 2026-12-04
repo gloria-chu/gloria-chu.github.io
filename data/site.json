@@ -33,7 +33,7 @@
   },
   "cv": {
     "name": "Gloria Chu",
-    "intro": "I have a strong passion for creating thoughtful and inspiring spaces, \nI drive projects from concept to completion.\n\nWith 15 years of international experience in interior design, I have developed a well-rounded skill set, navigating both the creative and technical dimensions of a project. I strive to deliver design excellence while facilitating a seamless project journey through effective communication and coordination with clients, consultants and contractors.\n\nHaving worked across a diverse range of sectors, including workplace, hospitality, museums and healthcare, I bring a breadth of experience and an adaptable approach to every project. I see constraints as opportunities for thoughtful innovation, developing designs that are responsive to each project's unique needs and identity. Balancing concepts with practical, strategic solutions, ensuring that creative vision is always grounded in purpose and possibility.",
+    "intro": "I have a strong passion for creating inspiring spaces;\nI drive projects from concept to completion.\n\nWith 15 years of international experience in interior design, I have developed a well-rounded skill set, \nnavigating both the creative and technical dimensions of a project. I am committed to design excellence \nwhile ensuring a seamless project journey through communication and coordination with clients, \nconsultants and contractors.\n\nHaving worked across a diverse range of sectors, including workplace, hospitality, museums and healthcare, I bring a breadth of experience and an adaptable approach to every project. I see constraints as opportunities for innovation, developing designs that are responsive to each project’s unique needs. Balancing concepts with practical, strategic solutions, ensuring that creative vision is always grounded in purpose and possibility.\n",
     "links": [
       {
         "label": "email",
@@ -112,7 +112,7 @@
       "slug": "mr-mrs-fox",
       "name": "Mr & Mrs Fox",
       "category": "fnb",
-      "description": "Mr & Mrs Fox is a 3-storeys bar & restaurant covering in total 10,000sf; catering over 230 seats indoor and outdoor.\n\nConcept inspired by the popular children’s novel, Fantastic Mr Fox. Eccentric details, vintage furniture & decor, gives the space a whimsical ambiance, creates the experience of entering a storybook.",
+      "description": "Mr & Mrs Fox is a 3-storeys bar & restaurant covering in total 10,000sf; catering over 230 seats indoor and outdoor.\n\nConcept inspired by the popular children’s novel, Fantastic Mr Fox. Eccentric details, hand-picked vintage furniture and decorations, lend the space a sense of fantasy, and unfolds like a scene from a storybook.",
       "year": "",
       "theme": "dark",
       "images": [
@@ -220,7 +220,8 @@
           "caption": "",
           "full": false
         }
-      ]
+      ],
+      "recognition": []
     },
     {
       "slug": "issaya",
@@ -310,7 +311,8 @@
           "caption": "",
           "full": true
         }
-      ]
+      ],
+      "recognition": []
     },
     {
       "slug": "little-creatures",
