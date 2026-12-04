@@ -202,6 +202,11 @@
     document.title = 'CV & contact — Gloria Chu';
     const rows = (arr) => (arr || []).map((r) => `<span>${esc(r.years)}</span><span>${esc(r.text)}</span>`).join('');
     const link = (l) => {
+      const addr = String(l.url || '').trim().replace(/^mailto:/i, '');
+      if (/^[^\s@/]+@[^\s@/]+\.[^\s@/]+$/.test(addr)) {
+        // email: show the address itself, clicking opens the visitor's mail app
+        return `<a href="mailto:${esc(addr)}" style="text-transform:none">${esc(addr)}</a>`;
+      }
       const ext = /^https?:/i.test(l.url);
       return `<a href="${esc(l.url)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(l.label)}${ext ? ' ↗' : ''}</a>`;
     };

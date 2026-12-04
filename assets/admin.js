@@ -462,7 +462,7 @@
   function renderCV(page) {
     const cv = data.cv;
     const parts = [
-      listEditor('contact links', 'for email use <b>mailto:you@example.com</b> as the link.', cv.links, [{ key: 'label', ph: 'label, e.g. instagram' }, { key: 'url', ph: 'link, e.g. https://instagram.com/…' }], () => ({ label: '', url: '' })),
+      listEditor('contact links', 'for email, just type your address as the link (e.g. you@example.com). the page shows the address itself.', cv.links, [{ key: 'label', ph: 'label, e.g. instagram' }, { key: 'url', ph: 'link, e.g. https://instagram.com/…' }], () => ({ label: '', url: '' })),
       listEditor('work experience', null, cv.experience, [{ key: 'years', ph: 'years, e.g. 2022 – present', cls: 'yrs' }, { key: 'text', ph: 'studio — role' }], () => ({ years: '', text: '' })),
       listEditor('skills', null, cv.skills, [{ ph: 'skill' }], ''),
       listEditor('recognition & publications', null, cv.awards, [{ key: 'years', ph: 'year', cls: 'yrs' }, { key: 'text', ph: 'award, feature or publication — project' }], () => ({ years: '', text: '' }))
