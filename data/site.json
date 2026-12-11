@@ -423,7 +423,7 @@
       "slug": "va-dundee",
       "name": "V&A Dundee",
       "category": "cultural",
-      "description": "Set within a landmark creation by Japanese architect Kengo Kuma, our interior team has undertaken the design of its Cafe, Retail and Restaurant space.\n\nInspired by the architecture itself and Dundee’s rich shipbuilding history, design details throughout the space resonate with both the past and future.",
+      "description": "Set within a landmark creation by Japanese architect Kengo Kuma, design of its Cafe, Retail and Restaurant space, is inspired by the architecture itself and Dundee’s rich shipbuilding history.",
       "year": "2018",
       "theme": "light",
       "images": [
@@ -531,7 +531,8 @@
           "caption": "",
           "full": false
         }
-      ]
+      ],
+      "recognition": []
     },
     {
       "slug": "m",
