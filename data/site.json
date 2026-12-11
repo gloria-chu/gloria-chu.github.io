@@ -774,7 +774,7 @@
       "slug": "one-crest",
       "name": "One Crest",
       "category": "workplace",
-      "description": "a CAT A building reception space designed for financial elites and beyond conventional luxury The design draws inspiration from fiction and character persona — the Cool Villain — where success, confidence and authority define the experience. \n\nIt embraces a reduced palette with high contrast, using repetition and indirect lighting to create a sense of drama, shaping an atmosphere that is both alluring and refined. A powerful, composed environment that reflects individuals that are accustomed to exclusivity, commanding presence and influence.",
+      "description": "This CAT A reception space is designed for financial elites, beyond conventional luxury, the design embodies a distinct persona — the Cool Villain — where success, quiet confidence & authority define the experience.\n\nIt embraces a reduced palette with high contrast, using repetition and indirect lighting to create a sense of drama. A powerful, composed environment that reflects individuals accustomed not just to exclusivity, but to commanding presence and influence.",
       "year": "",
       "theme": "dark",
       "images": [
@@ -834,7 +834,8 @@
           "caption": "",
           "full": false
         }
-      ]
+      ],
+      "recognition": []
     },
     {
       "slug": "liverpool-office",
