@@ -537,7 +537,7 @@
       "slug": "m",
       "name": "M+",
       "category": "cultural",
-      "description": "M+ Museum stands as a landmark of contemporary visual culture, designed by Herzog & de Meuron. With its striking architectural presence and mission to inspire creativity, M+ demands equally thoughtful and immersive interior spaces.\n\nAs a Hong Kong native, working on this project from London is especially meaningful, allowing me to contribute, celebrate and take pride in the rich cultural heritage of my hometown.\n\nAs part of the appointed interior team, we help shape this iconic project through the design of its two museum shops - crafting retail environments that echo the museum’s bold identity while offering visitors a seamless and inspiring extension of their cultural experience.",
+      "description": "M+ Museum stands as a landmark of contemporary visual culture, designed by Herzog & de Meuron.\nWith its striking architectural presence and advocacy of creativity, M+ demands equally inspiring and impactful\ninterior spaces.\n\nAs a Hong Kong native, working on this project from London is especially meaningful, allowing me to contribute, celebrate and take pride in the rich cultural heritage of my hometown.",
       "year": "2021",
       "theme": "light",
       "images": [
@@ -645,7 +645,8 @@
           "caption": "",
           "full": false
         }
-      ]
+      ],
+      "recognition": []
     },
     {
       "slug": "springer-nature",
