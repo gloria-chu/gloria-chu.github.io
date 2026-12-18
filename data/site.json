@@ -659,11 +659,11 @@
       "theme": "light",
       "images": [
         {
-          "src": "images/springer-nature/mxta8zlg96tz.jpg",
-          "thumb": "images/springer-nature/mxta8zlg96tz-thumb.jpg",
-          "w": 1714,
+          "src": "images/springer-nature/mx6ceokmeq1f.jpg",
+          "thumb": "images/springer-nature/mx6ceokmeq1f-thumb.jpg",
+          "w": 1602,
           "h": 2400,
-          "caption": "",
+          "caption": "The library at the atrium houses a curated collection of books and publications, reflecting the client’s identity as a publisher while enhancing the culture of reading and discovery.",
           "full": true
         },
         {
@@ -715,14 +715,6 @@
           "full": false
         },
         {
-          "src": "images/springer-nature/mx6ceokmeq1f.jpg",
-          "thumb": "images/springer-nature/mx6ceokmeq1f-thumb.jpg",
-          "w": 1602,
-          "h": 2400,
-          "caption": "The library at the atrium houses a curated collection of books and publications, reflecting the client’s identity as a publisher while enhancing the culture of reading and discovery.",
-          "full": false
-        },
-        {
           "src": "images/springer-nature/mx6ceq8lk3uf.jpg",
           "thumb": "images/springer-nature/mx6ceq8lk3uf-thumb.jpg",
           "w": 1602,
@@ -759,6 +751,14 @@
           "thumb": "images/springer-nature/mx6ceqif77ns-thumb.jpg",
           "w": 2400,
           "h": 1800,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mxta8zlg96tz.jpg",
+          "thumb": "images/springer-nature/mxta8zlg96tz-thumb.jpg",
+          "w": 1714,
+          "h": 2400,
           "caption": "",
           "full": false
         }
