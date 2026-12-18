@@ -659,9 +659,9 @@
       "theme": "light",
       "images": [
         {
-          "src": "images/springer-nature/mxt9wi5tg9br.jpg",
-          "thumb": "images/springer-nature/mxt9wi5tg9br-thumb.jpg",
-          "w": 1920,
+          "src": "images/springer-nature/mxta8zlg96tz.jpg",
+          "thumb": "images/springer-nature/mxta8zlg96tz-thumb.jpg",
+          "w": 1714,
           "h": 2400,
           "caption": "",
           "full": true
@@ -761,14 +761,6 @@
           "h": 1800,
           "caption": "",
           "full": false
-        },
-        {
-          "src": "images/springer-nature/mx6ceoyy7h1t.jpg",
-          "thumb": "images/springer-nature/mx6ceoyy7h1t-thumb.jpg",
-          "w": 1602,
-          "h": 2400,
-          "caption": "",
-          "full": true
         }
       ],
       "recognition": [
@@ -778,73 +770,6 @@
         }
       ],
       "showRecognition": true
-    },
-    {
-      "slug": "one-crest",
-      "name": "One Crest",
-      "category": "workplace",
-      "description": "This CAT A reception space is designed for financial elites, beyond conventional luxury, the design embodies a distinct persona — the Cool Villain — where success, quiet confidence & authority define the experience.\n\nIt embraces a reduced palette with high contrast, using repetition and indirect lighting to create a sense of drama. A powerful, composed environment that reflects individuals accustomed not just to exclusivity, but to commanding presence and influence.",
-      "year": "",
-      "theme": "dark",
-      "images": [
-        {
-          "src": "images/one-crest/mx6blc5fp4fp.jpg",
-          "thumb": "images/one-crest/mx6blc5fp4fp-thumb.jpg",
-          "w": 1920,
-          "h": 1080,
-          "caption": "",
-          "full": true
-        },
-        {
-          "src": "images/one-crest/mx6blblub3dp.jpg",
-          "thumb": "images/one-crest/mx6blblub3dp-thumb.jpg",
-          "w": 1920,
-          "h": 1080,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blbuicrst.jpg",
-          "thumb": "images/one-crest/mx6blbuicrst-thumb.jpg",
-          "w": 1920,
-          "h": 1080,
-          "caption": "The transition from the high-ceilinged space into the more intimate lift lobby is articulated through a portal of staggered, receding arches, guiding the shift in scale while creating a sense of enclosure.",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blc1c8w0p.jpg",
-          "thumb": "images/one-crest/mx6blc1c8w0p-thumb.jpg",
-          "w": 2400,
-          "h": 1698,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blbqlxy7s.jpg",
-          "thumb": "images/one-crest/mx6blbqlxy7s-thumb.jpg",
-          "w": 2400,
-          "h": 1350,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blc39cnlc.jpg",
-          "thumb": "images/one-crest/mx6blc39cnlc-thumb.jpg",
-          "w": 1920,
-          "h": 1080,
-          "caption": "",
-          "full": false
-        },
-        {
-          "src": "images/one-crest/mx6blbs5x8sr.jpg",
-          "thumb": "images/one-crest/mx6blbs5x8sr-thumb.jpg",
-          "w": 720,
-          "h": 1008,
-          "caption": "",
-          "full": false
-        }
-      ],
-      "recognition": []
     },
     {
       "slug": "liverpool-office",
@@ -1055,6 +980,73 @@
         }
       ],
       "showRecognition": true
+    },
+    {
+      "slug": "one-crest",
+      "name": "One Crest",
+      "category": "workplace",
+      "description": "This CAT A reception space is designed for financial elites, beyond conventional luxury, the design embodies a distinct persona — the Cool Villain — where success, quiet confidence & authority define the experience.\n\nIt embraces a reduced palette with high contrast, using repetition and indirect lighting to create a sense of drama. A powerful, composed environment that reflects individuals accustomed not just to exclusivity, but to commanding presence and influence.",
+      "year": "",
+      "theme": "dark",
+      "images": [
+        {
+          "src": "images/one-crest/mx6blc5fp4fp.jpg",
+          "thumb": "images/one-crest/mx6blc5fp4fp-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/one-crest/mx6blblub3dp.jpg",
+          "thumb": "images/one-crest/mx6blblub3dp-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blbuicrst.jpg",
+          "thumb": "images/one-crest/mx6blbuicrst-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "The transition from the high-ceilinged space into the more intimate lift lobby is articulated through a portal of staggered, receding arches, guiding the shift in scale while creating a sense of enclosure.",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blc1c8w0p.jpg",
+          "thumb": "images/one-crest/mx6blc1c8w0p-thumb.jpg",
+          "w": 2400,
+          "h": 1698,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blbqlxy7s.jpg",
+          "thumb": "images/one-crest/mx6blbqlxy7s-thumb.jpg",
+          "w": 2400,
+          "h": 1350,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blc39cnlc.jpg",
+          "thumb": "images/one-crest/mx6blc39cnlc-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/one-crest/mx6blbs5x8sr.jpg",
+          "thumb": "images/one-crest/mx6blbs5x8sr-thumb.jpg",
+          "w": 720,
+          "h": 1008,
+          "caption": "",
+          "full": false
+        }
+      ],
+      "recognition": []
     }
   ]
 }
