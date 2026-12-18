@@ -659,34 +659,26 @@
       "theme": "light",
       "images": [
         {
-          "src": "images/springer-nature/mx6ceoyy7h1t.jpg",
-          "thumb": "images/springer-nature/mx6ceoyy7h1t-thumb.jpg",
-          "w": 1602,
+          "src": "images/springer-nature/mxt9wi5tg9br.jpg",
+          "thumb": "images/springer-nature/mxt9wi5tg9br-thumb.jpg",
+          "w": 1920,
           "h": 2400,
           "caption": "",
           "full": true
-        },
-        {
-          "src": "images/springer-nature/mx6ceokmeq1f.jpg",
-          "thumb": "images/springer-nature/mx6ceokmeq1f-thumb.jpg",
-          "w": 1602,
-          "h": 2400,
-          "caption": "The library at the atrium houses a curated collection of books and publications, reflecting the client’s identity as a publisher while enhancing the culture of reading and discovery.",
-          "full": true
-        },
-        {
-          "src": "images/springer-nature/mx6ceqn1lv4a.jpg",
-          "thumb": "images/springer-nature/mx6ceqn1lv4a-thumb.jpg",
-          "w": 2400,
-          "h": 1800,
-          "caption": "",
-          "full": false
         },
         {
           "src": "images/springer-nature/mx6cep5xu9lz.jpg",
           "thumb": "images/springer-nature/mx6cep5xu9lz-thumb.jpg",
           "w": 2400,
           "h": 1602,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceqn1lv4a.jpg",
+          "thumb": "images/springer-nature/mx6ceqn1lv4a-thumb.jpg",
+          "w": 2400,
+          "h": 1800,
           "caption": "",
           "full": false
         },
@@ -720,6 +712,14 @@
           "w": 2400,
           "h": 1602,
           "caption": "new lockers and collaborative spaces are carved out to suit today's way of working",
+          "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceokmeq1f.jpg",
+          "thumb": "images/springer-nature/mx6ceokmeq1f-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "The library at the atrium houses a curated collection of books and publications, reflecting the client’s identity as a publisher while enhancing the culture of reading and discovery.",
           "full": false
         },
         {
@@ -761,6 +761,14 @@
           "h": 1800,
           "caption": "",
           "full": false
+        },
+        {
+          "src": "images/springer-nature/mx6ceoyy7h1t.jpg",
+          "thumb": "images/springer-nature/mx6ceoyy7h1t-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "",
+          "full": true
         }
       ],
       "recognition": [
