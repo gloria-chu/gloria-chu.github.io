@@ -28,7 +28,8 @@
       "one-crest",
       "springer-nature",
       "little-creatures",
-      "liverpool-office"
+      "liverpool-office",
+      "city-workplace"
     ]
   },
   "cv": {
@@ -658,19 +659,19 @@
       "theme": "light",
       "images": [
         {
-          "src": "images/springer-nature/mx6ceokmeq1f.jpg",
-          "thumb": "images/springer-nature/mx6ceokmeq1f-thumb.jpg",
-          "w": 1602,
-          "h": 2400,
-          "caption": "The library at the atrium houses a curated collection of books and publications, reflecting the client’s identity as a publisher while enhancing the culture of reading and discovery.",
-          "full": true
-        },
-        {
           "src": "images/springer-nature/mx6ceoyy7h1t.jpg",
           "thumb": "images/springer-nature/mx6ceoyy7h1t-thumb.jpg",
           "w": 1602,
           "h": 2400,
           "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/springer-nature/mx6ceokmeq1f.jpg",
+          "thumb": "images/springer-nature/mx6ceokmeq1f-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "The library at the atrium houses a curated collection of books and publications, reflecting the client’s identity as a publisher while enhancing the culture of reading and discovery.",
           "full": true
         },
         {
@@ -930,6 +931,119 @@
         {
           "years": "2024",
           "text": "Mix Awards North 2024 Project of the Year Finalist"
+        }
+      ],
+      "showRecognition": true
+    },
+    {
+      "slug": "city-workplace",
+      "name": "City Workplace",
+      "category": "workplace",
+      "description": "The client initially envisioned a strict adherence to the corporate branding guidelines, with full utilisation of the brand’s colours throughout the interior.\n\nMindful of the need for balance and harmony, we advised a more considered application, refining the palette to better suit the spatial context. Achieving a more sophisticated interior without overwhelming the space, while retaining the essence of the company’s identity.",
+      "year": "2026",
+      "theme": "light",
+      "images": [
+        {
+          "src": "images/city-workplace/mxt8dm4f5fmh.jpg",
+          "thumb": "images/city-workplace/mxt8dm4f5fmh-thumb.jpg",
+          "w": 1856,
+          "h": 2304,
+          "caption": "A sculptural reception desk with an organically shaped marble top, softens the formality of the corporate setting.",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8eadkg5kb.jpg",
+          "thumb": "images/city-workplace/mxt8eadkg5kb-thumb.jpg",
+          "w": 1147,
+          "h": 1146,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8jf7u18tp.jpg",
+          "thumb": "images/city-workplace/mxt8jf7u18tp-thumb.jpg",
+          "w": 2400,
+          "h": 1600,
+          "caption": "",
+          "full": true
+        },
+        {
+          "src": "images/city-workplace/mxt8twhrepwd.jpg",
+          "thumb": "images/city-workplace/mxt8twhrepwd-thumb.jpg",
+          "w": 1920,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8wkolzubs.jpg",
+          "thumb": "images/city-workplace/mxt8wkolzubs-thumb.jpg",
+          "w": 2400,
+          "h": 1600,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8ea3utoyw.jpg",
+          "thumb": "images/city-workplace/mxt8ea3utoyw-thumb.jpg",
+          "w": 1920,
+          "h": 1080,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8ojz8bqeb.jpg",
+          "thumb": "images/city-workplace/mxt8ojz8bqeb-thumb.jpg",
+          "w": 2400,
+          "h": 1350,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt93bemfeil.jpg",
+          "thumb": "images/city-workplace/mxt93bemfeil-thumb.jpg",
+          "w": 1080,
+          "h": 1350,
+          "caption": "The client initially envisioned a strict adherence to the corporate branding guidelines, with full utilisation of the brand’s colours throughout the interior.",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt93bd45e5z.jpg",
+          "thumb": "images/city-workplace/mxt93bd45e5z-thumb.jpg",
+          "w": 1080,
+          "h": 1350,
+          "caption": "We advised a more considered application, refining the palette to better suit the spatial context. ",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8pnxo4r5e.jpg",
+          "thumb": "images/city-workplace/mxt8pnxo4r5e-thumb.jpg",
+          "w": 2400,
+          "h": 1340,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8xbrzyyqk.jpg",
+          "thumb": "images/city-workplace/mxt8xbrzyyqk-thumb.jpg",
+          "w": 1600,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/city-workplace/mxt8q2c5kl5l.jpg",
+          "thumb": "images/city-workplace/mxt8q2c5kl5l-thumb.jpg",
+          "w": 1856,
+          "h": 2304,
+          "caption": "",
+          "full": false
+        }
+      ],
+      "recognition": [
+        {
+          "years": "2026",
+          "text": " Better Future London Design Awards 2026 Gold"
         }
       ],
       "showRecognition": true
