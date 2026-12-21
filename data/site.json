@@ -8,8 +8,8 @@
       "textLight": "#b56947"
     },
     "defaultTheme": "dark",
-    "titleFont": "Antonio",
-    "bodyFont": "Helvetica",
+    "titleFont": "DM Serif Display",
+    "bodyFont": "Space Grotesk",
     "titleSize": {
       "min": 50,
       "vw": 7,
