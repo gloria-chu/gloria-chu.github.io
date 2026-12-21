@@ -29,7 +29,8 @@
       "city-workplace",
       "little-creatures",
       "springer-nature",
-      "liverpool-office"
+      "liverpool-office",
+      "studio-jazz-bar"
     ]
   },
   "cv": {
@@ -311,6 +312,73 @@
           "h": 2400,
           "caption": "",
           "full": true
+        }
+      ],
+      "recognition": []
+    },
+    {
+      "slug": "studio-jazz-bar",
+      "name": "Studio Jazz Bar",
+      "category": "workplace",
+      "description": "Despite its prime location the site of Studio Jazz Bar is relatively modest in footprint. Embracing its intimate scale, it is designed to feel like a hidden gem - warm, moody and tucked away.",
+      "year": "",
+      "theme": "dark",
+      "images": [
+        {
+          "src": "images/studio-jazz-bar/mxx3cixdltqe.jpg",
+          "thumb": "images/studio-jazz-bar/mxx3cixdltqe-thumb.jpg",
+          "w": 2400,
+          "h": 1602,
+          "caption": "Acoustic timber panel envelopes the space, creating a cocoon-like atmosphere.",
+          "full": true
+        },
+        {
+          "src": "images/studio-jazz-bar/mxx3crhgyuuv.jpg",
+          "thumb": "images/studio-jazz-bar/mxx3crhgyuuv-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/studio-jazz-bar/mxx3cr86x3nj.jpg",
+          "thumb": "images/studio-jazz-bar/mxx3cr86x3nj-thumb.jpg",
+          "w": 2400,
+          "h": 1602,
+          "caption": "Integrated strip lighting frames the marble platform, ripples outwards connecting the walls and ceiling, heightens the performance and the energy from the stage.",
+          "full": false
+        },
+        {
+          "src": "images/studio-jazz-bar/mxx3cyw26z1d.jpg",
+          "thumb": "images/studio-jazz-bar/mxx3cyw26z1d-thumb.jpg",
+          "w": 2400,
+          "h": 1350,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/studio-jazz-bar/mxx3cyt3rudo.jpg",
+          "thumb": "images/studio-jazz-bar/mxx3cyt3rudo-thumb.jpg",
+          "w": 2400,
+          "h": 1602,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/studio-jazz-bar/mxx3d9d2vcw6.jpg",
+          "thumb": "images/studio-jazz-bar/mxx3d9d2vcw6-thumb.jpg",
+          "w": 2400,
+          "h": 927,
+          "caption": "",
+          "full": false
+        },
+        {
+          "src": "images/studio-jazz-bar/mxx3d61vvsrf.jpg",
+          "thumb": "images/studio-jazz-bar/mxx3d61vvsrf-thumb.jpg",
+          "w": 1602,
+          "h": 2400,
+          "caption": "",
+          "full": false
         }
       ],
       "recognition": []
